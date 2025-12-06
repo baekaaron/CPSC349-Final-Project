@@ -11,7 +11,7 @@ My submission for Computer Science 349-05, Homework 4
 # Additional Information
 
 * Recipe Book Website Using Github Pages
-* Website URL: https://baekaaron.github.io/CPSC349-React-Exercise/
+* Website URL: https://baekaaron.github.io/CPSC349-Final-Project/
 
 ## Recipe Website
 * • Fetch recipe data from TheMealDB API.
